@@ -21,9 +21,15 @@ body {
 }
 
 .container {
-  max-width: 800px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 2.5rem 1.25rem;
+}
+
+.container > *:not(.hero) {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 a {
@@ -85,7 +91,7 @@ h3 {
 
 .hero {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 280px 1fr;
   grid-template-areas:
     "avatar intro"
     "avatar about";
@@ -100,7 +106,7 @@ h3 {
 
 .avatar {
   grid-area: avatar;
-  width: 200px;
+  width: 280px;
   height: auto;
   object-fit: cover;
   border: 1px solid var(--border);
@@ -116,7 +122,7 @@ h3 {
 }
 
 .tagline {
-  font-weight: 600;
+  font-weight: 500;
   margin-bottom: 0.5rem;
 }
 
@@ -268,7 +274,7 @@ footer {
 
   .avatar {
     order: 2;
-    width: 160px;
+    width: 220px;
     margin: 1rem 0;
   }
 
